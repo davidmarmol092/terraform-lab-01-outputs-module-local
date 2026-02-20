@@ -1,0 +1,1 @@
+# terraform-lab-01-outputs-module-local
